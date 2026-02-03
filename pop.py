@@ -1,18 +1,16 @@
-def triple_atack(damage_one,damage_two,damage_three):
-    return damage_one + damage_two + damage_three
+def get_title(first_name , last_name ,job):
+    title = first_name + " " + last_name + "the" + job
+    return title
 
-attack_one = 2
-attack_two = 4
-attack_three = 3
-first_triple_attack_demage = triple_atack(attack_one,attack_two,attack_three)
-print("Получаем урон для",attack_one,attack_two,"и",attack_three," ")
-print(first_triple_attack_demage,"очков урона нанесено!")
-print("===================================")
+def test(first_name , last_name , job):
+    title = get_title(first_name,last_name,job)
+    print("Имя:",first_name)
+    print("Фамиля:",last_name)
+    print("Профессия:",job)
+    print("Титул:", title)
+    print("=======================================")
 
-attack_four = -1
-attack_five = 10
-attack_six = 5
-second_triple_attack_damage = triple_atack(attack_four,attack_five,attack_six)
-print("Получаем урон для",attack_four,attack_five,"и",attack_six," ")
-print(second_triple_attack_damage,"очков урона нанесено!")
-print("===================================")
+test("Frodo","Baggins","warrior")
+test("Bilbo","Baggins","thief")
+test("Gandalf","The Grey","wizard")
+test("Aragorn","Son of Arathorn","ranger")
