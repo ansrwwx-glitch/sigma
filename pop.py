@@ -1,16 +1,19 @@
-def become_warrior(full_name,power):
-    title = full_name + " the warrior"
-    new_power = power
-    return title , new_power
+def curse(weapon_demage):
+    r_1 = weapon_demage * 0.5
+    r_2 = weapon_demage * 0.25
+    return r_1 , r_2
+
+def test(weapon_demage):
+    print("Базовый урон оружия:",float(weapon_demage))
+    print("Накладываем проклятие...")
+    r_1 , r_2 = curse(weapon_demage)
+    print("С малым проклятием урон:",float(r_1),"ед.")
+    print("С большим проклятием урон:",float(r_2),"ед.")
+    print("============================================")
 
 def main():
-    test("Frodo Baggins",5)
-    test("Bilbo Baggins",10)
-    test("Grandalf The Grey",9000)
-
-def test(input1,input2):
-    result1,result2=become_warrior(input1,input2)
-    print(result1,"имеет уревень силы:",result2)
-
+    test(100)
+    test(500)
+    test(1000)
 
 main()
